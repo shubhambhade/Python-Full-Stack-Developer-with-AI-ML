@@ -1,0 +1,9 @@
+class Parent:
+    def parent_method(self):
+        print("parent method")
+class Child(Parent):
+    def child_method(self):
+        print("chile method")
+child = Child()
+child.parent_method()
+child.child_method()

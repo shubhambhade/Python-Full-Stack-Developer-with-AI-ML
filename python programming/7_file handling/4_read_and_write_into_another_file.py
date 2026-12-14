@@ -1,0 +1,5 @@
+read_data = open("abc.txt")
+write_data = open('write_data_into_new_file.txt','w')
+write_data.write(read_data.read())
+read_data.close()
+write_data.close()

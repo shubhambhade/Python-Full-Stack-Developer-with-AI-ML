@@ -1,0 +1,5 @@
+f = open('image.png','rb')
+binary_data = f.read()
+f1 = open("newimage.png",'wb')
+f1.write(binary_data)
+print(binary_data)

@@ -1,0 +1,11 @@
+f = open('abc.txt','r')
+# data = f.read()
+# print(data)
+# data = f.read(3)
+# print(data)
+# data = f.readline()
+# print(data)
+data = f.readlines()
+print(data)
+print()
+f.close

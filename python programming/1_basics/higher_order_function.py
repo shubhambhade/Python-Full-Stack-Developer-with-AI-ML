@@ -15,7 +15,7 @@ def find(sum):
     return even_sum,odd_sum,div3_sum
 
 # higher order function
-def return_sum(func,arr):
+def calculate(func,arr):
     result = 0
     for i in arr:
         if func(i):
@@ -27,6 +27,6 @@ x = lambda x : x % 2 == 0
 y = lambda x : x % 2 != 0
 z = lambda x : x % 3 == 0
 
-print(return_sum(x,l))
-print(return_sum(y,l))
-print(return_sum(z,l))
+print(calculate(x,l))
+print(calculate(y,l))
+print(calculate(z,l))

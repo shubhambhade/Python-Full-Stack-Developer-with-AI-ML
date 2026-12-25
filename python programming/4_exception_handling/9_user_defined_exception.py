@@ -11,4 +11,4 @@ if age > 60:
 elif age < 18:
     raise TooYoungException("please wait some more time, definitly you will get best match")
 else:
-    print("Thanks for registration. you will get match details aoon by email..")
+    print("Thanks for registration. you will get match details as soon by email..")

@@ -5,5 +5,6 @@ class MyThread(Thread):
             print("child thread")
 t =  MyThread()           
 t.start()
+
 for i in range(10):
     print("main thread")
